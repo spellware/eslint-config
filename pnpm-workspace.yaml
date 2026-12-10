@@ -19,3 +19,7 @@ blockExoticSubdeps: true
 
 # Allow the lockfile to be updated during install (set to true in CI for stricter reproducibility)
 preferFrozenLockfile: false
+
+# Temporary: remove once @nhcarrigan/typescript-config@6.0.0 is older than minimumReleaseAge (around 20 December 2026)
+minimumReleaseAgeExclude:
+  - "@nhcarrigan/typescript-config"

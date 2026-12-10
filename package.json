@@ -54,11 +54,12 @@
     "vitest": ">=2"
   },
   "devDependencies": {
-    "@nhcarrigan/typescript-config": "4.0.0",
+    "@nhcarrigan/typescript-config": "6.0.0",
     "@types/eslint": "9.6.1",
     "@types/node": "26.6.11",
+    "@typescript/native": "npm:typescript@7.0.2",
     "eslint": "10.16.0",
-    "typescript": "6.0.3",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
     "vitest": "5.1.2"
   }
 }

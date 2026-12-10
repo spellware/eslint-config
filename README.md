@@ -16,7 +16,7 @@ npm i @nhcarrigan/eslint-config eslint
 
 ## Compatibility
 
-This package is compatible with ESLint 9.
+This package is compatible with ESLint 9.38 or later (ESLint 10 is not supported yet) and TypeScript 6.0.
 
 ## Usage
 

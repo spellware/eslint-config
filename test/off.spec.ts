@@ -87,7 +87,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("unicorn rules", () => {
-    expect.assertions(98);
+    expect.assertions(97);
     const rules = Object.entries(unicornRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)

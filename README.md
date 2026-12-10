@@ -89,11 +89,11 @@ The only exception is the `disabledEslintRules` object, which explicitly turns o
 
 ### Proposing Style Changes
 
-All style changes should be proposed in our [chat server](https://chat.nhcarrigan.com).
+All style changes should be proposed in our [chat server](https://chat.spellware.dev).
 
 ## Feedback and Bugs
 
-If you have feedback or a bug report, please [log a ticket on our forum](https://support.nhcarrigan.com).
+If you have feedback or a bug report, please [log a ticket on our forum](https://support.spellware.dev).
 
 ## Contributing
 
@@ -105,10 +105,10 @@ Before interacting with our community, please read our [Code of Conduct](CODE_OF
 
 ## License
 
-This software is licensed under our [global software license](https://docs.nhcarrigan.com/legal/license/).
+This software is licensed under our [global software license](https://docs.spellware.dev/legal/license/).
 
-Copyright held by Naomi Carrigan.
+Copyright held by SpellWare.
 
 ## Contact
 
-We may be contacted through our [Chat Server](http://chat.nhcarrigan.com) or via email at `contact@nhcarrigan.com`.
+We may be contacted through our [Chat Server](http://chat.spellware.dev) or via email at `contact@nhcarrigan.com`.

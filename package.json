@@ -14,7 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://git.nhcarrigan.com/nhcarrigan/eslint-config.git"
+    "url": "https://github.com/spellware/eslint-config.git"
   },
   "engines": {
     "node": ">=22",
@@ -24,11 +24,11 @@
     "eslint"
   ],
   "author": "Naomi Carrigan",
-  "license": "SEE LICENSE IN https://docs.nhcarrigan.com/#/license",
+  "license": "SEE LICENSE IN https://docs.spellware.dev/#/license",
   "bugs": {
-    "url": "https://git.nhcarrigan.com/nhcarrigan/eslint-config/issues"
+    "url": "https://github.com/spellware/eslint-config/issues"
   },
-  "homepage": "https://git.nhcarrigan.com/nhcarrigan/eslint-config",
+  "homepage": "https://github.com/spellware/eslint-config",
   "dependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
     "@eslint/compat": "2.1.1",

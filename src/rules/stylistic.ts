@@ -61,11 +61,13 @@ export const stylisticRules: Linter.RulesRecord = {
     "warn",
     { allowParens: false, onlyOneSimpleParam: false },
   ],
-  "stylistic/no-extra-parens":     [ "warn", "all" ],
-  "stylistic/no-extra-semi":       "warn",
-  "stylistic/no-floating-decimal": "warn",
-  "stylistic/no-mixed-operators":
-  [ "warn", { allowSamePrecedence: false } ],
+  "stylistic/no-extra-parens": [
+    "warn",
+    "all",
+    { nestedBinaryExpressions: false },
+  ],
+  "stylistic/no-extra-semi":            "warn",
+  "stylistic/no-floating-decimal":      "warn",
   "stylistic/no-mixed-spaces-and-tabs": [ "warn" ],
   "stylistic/no-multi-spaces":
     [ "warn", { exceptions: { Property: true, TSTypeAnnotation: true } } ],

@@ -1,13 +1,12 @@
 /**
- * @copyright nhcarrigan
- * @license Naomi's Public License
+ * @copyright SpellWare
+ * @license SpellWare License
  * @author Naomi Carrigan
  */
 
 import { describe, expect, it } from "vitest";
 import config from "../src/index.ts";
 import { commentsRules } from "../src/rules/comments.ts";
-import { deprecationRules } from "../src/rules/deprecation.ts";
 import { eslintRules } from "../src/rules/eslint.ts";
 import { importRules } from "../src/rules/import.ts";
 import { jsdocRules } from "../src/rules/jsdoc.ts";
@@ -32,6 +31,7 @@ expect.extend({
     for (const [ key, value ] of Object.entries(expected)) {
       if (!(key in received)) {
         missingRules.push(key);
+      // eslint-disable-next-line unicorn/no-this-outside-of-class -- Vitest binds the matcher context to this.
       } else if (!this.equals(received[key], value)) {
         mismatchedRules.push(key);
       }
@@ -72,15 +72,6 @@ const baseProperties = (
   expect(ruleset?.plugins, "missing @typescript-eslint plugin").toHaveProperty(
     "@typescript-eslint",
   );
-  // eslint-disable-next-line @typescript-eslint/no-unused-expressions -- This is a test.
-  isNoTypes
-    ? expect(
-      ruleset?.plugins,
-      "should not have deprecation plugin",
-    ).not.toHaveProperty("deprecation")
-    : expect(ruleset?.plugins, "missing deprecation plugin").toHaveProperty(
-      "deprecation",
-    );
   expect(ruleset?.plugins, "missing import plugin").toHaveProperty("import");
   expect(ruleset?.plugins, "missing jsdoc plugin").toHaveProperty("jsdoc");
   expect(ruleset?.plugins, "missing sort-keys-fix plugin").toHaveProperty(
@@ -94,15 +85,6 @@ const baseProperties = (
   expect(ruleset?.rules, "missing typescript-eslint rules").toContainRules(
     typescriptEslintRules,
   );
-  // eslint-disable-next-line @typescript-eslint/no-unused-expressions -- This is a test.
-  isNoTypes
-    ? expect(
-      ruleset?.rules,
-      "should not have deprecation rules",
-    ).not.toContainRules(deprecationRules)
-    : expect(ruleset?.rules, "missing deprecation rules").toContainRules(
-      deprecationRules,
-    );
   expect(ruleset?.rules, "missing import rules").toContainRules(importRules);
   expect(ruleset?.rules, "missing jsdoc rules").toContainRules(jsdocRules);
   expect(ruleset?.rules, "missing sort-keys-fix rules").toContainRules(
@@ -129,7 +111,7 @@ const baseProperties = (
 describe("global config", () => {
   // #region Typescript
   it("should apply the expected plugins for typescript", () => {
-    expect.assertions(27);
+    expect.assertions(25);
     const ruleset = config.find((rule) => {
       return rule?.files?.includes("src/**/*.ts");
     });
@@ -161,13 +143,13 @@ describe("global config", () => {
     expect(
       Object.keys(ruleset?.plugins ?? {}),
       "should not have extraneous plugins",
-    ).toHaveLength(8);
+    ).toHaveLength(7);
   });
   // #endregion
 
   // #region Vitest
   it("should apply the expected plugins for vitest files", () => {
-    expect.assertions(27);
+    expect.assertions(25);
     const ruleset = config.find((rule) => {
       return rule?.files?.includes("test/**/*.spec.ts");
     });
@@ -200,7 +182,7 @@ describe("global config", () => {
 
   // #region Playwright
   it("should apply the expected plugins for playwright", () => {
-    expect.assertions(27);
+    expect.assertions(25);
     const ruleset = config.find((rule) => {
       return rule?.files?.includes("e2e/**/*.spec.ts");
     });
@@ -236,7 +218,7 @@ describe("global config", () => {
 
   // #region React
   it("should apply the expected plugins for react", () => {
-    expect.assertions(27);
+    expect.assertions(25);
     const ruleset = config.find((rule) => {
       return rule?.files?.includes("src/**/*.tsx");
     });
@@ -264,7 +246,7 @@ describe("global config", () => {
     expect(
       Object.keys(ruleset?.plugins ?? {}),
       "should not have extraneous plugins",
-    ).toHaveLength(9);
+    ).toHaveLength(8);
   });
   // #endregion
 });

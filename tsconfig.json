@@ -20,6 +20,7 @@
     "outDir": "prod",
     "sourceMap": true,
     "declaration": true,
+    "types": ["node"]
   },
   "exclude": ["./test", "vitest.config.ts"]
 }

@@ -1,6 +1,6 @@
 /**
- * @copyright nhcarrigan
- * @license Naomi's Public License
+ * @copyright SpellWare
+ * @license SpellWare License
  * @author Naomi Carrigan
  */
 
@@ -21,12 +21,14 @@ const typescriptEslintRulesWithTypes: Linter.RulesRecord = {
   "@typescript-eslint/no-array-delete":                "error",
   "@typescript-eslint/no-base-to-string":              [ "error" ],
   "@typescript-eslint/no-confusing-void-expression":   [ "error" ],
+  "@typescript-eslint/no-deprecated":                  "error",
   "@typescript-eslint/no-duplicate-type-constituents": [ "error" ],
   "@typescript-eslint/no-floating-promises":           [ "error" ],
   "@typescript-eslint/no-implied-eval":                [ "error" ],
   "@typescript-eslint/no-meaningless-void-operator":   [ "warn" ],
   "@typescript-eslint/no-misused-promises":
-  [ "error" ],
+    [ "error" ],
+  "@typescript-eslint/no-misused-spread":                      "error",
   "@typescript-eslint/no-mixed-enums":                         "error",
   "@typescript-eslint/no-redundant-type-constituents":         "warn",
   "@typescript-eslint/no-unnecessary-boolean-literal-compare": [ "warn" ],
@@ -35,16 +37,19 @@ const typescriptEslintRulesWithTypes: Linter.RulesRecord = {
   "@typescript-eslint/no-unnecessary-template-expression":     "warn",
   "@typescript-eslint/no-unnecessary-type-arguments":          "warn",
   "@typescript-eslint/no-unnecessary-type-assertion":          [ "warn" ],
+  "@typescript-eslint/no-unnecessary-type-conversion":         "warn",
   "@typescript-eslint/no-unnecessary-type-parameters":         "warn",
   "@typescript-eslint/no-unsafe-argument":                     "error",
   "@typescript-eslint/no-unsafe-assignment":                   "error",
   "@typescript-eslint/no-unsafe-call":                         "error",
   "@typescript-eslint/no-unsafe-declaration-merging":          "error",
+  "@typescript-eslint/no-unsafe-enum-assignment":              "error",
   "@typescript-eslint/no-unsafe-enum-comparison":              "error",
   "@typescript-eslint/no-unsafe-function-type":                "error",
   "@typescript-eslint/no-unsafe-member-access":                "error",
   "@typescript-eslint/no-unsafe-return":                       "error",
   "@typescript-eslint/no-unsafe-unary-minus":                  "error",
+  "@typescript-eslint/no-useless-default-assignment":          "warn",
   "@typescript-eslint/only-throw-error":                       [ "error" ],
   "@typescript-eslint/prefer-destructuring":                   [ "warn" ],
   "@typescript-eslint/prefer-find":                            "error",
@@ -58,7 +63,7 @@ const typescriptEslintRulesWithTypes: Linter.RulesRecord = {
   "@typescript-eslint/prefer-return-this-type":                "warn",
   "@typescript-eslint/prefer-string-starts-ends-with":         "error",
   "@typescript-eslint/promise-function-async":
-  [ "error", { allowAny: false } ],
+    [ "error", { allowAny: false } ],
   "@typescript-eslint/require-array-sort-compare": [
     "error",
     { ignoreStringArrays: false },
@@ -94,6 +99,7 @@ const typescriptEslintRulesWithTypes: Linter.RulesRecord = {
       allowString:         false,
     },
   ],
+  "@typescript-eslint/strict-void-return":          "warn",
   "@typescript-eslint/switch-exhaustiveness-check": [
     "error",
     { requireDefaultForNonUnion: true },
@@ -109,7 +115,7 @@ const typescriptEslintRulesWithTypes: Linter.RulesRecord = {
 const typescriptEslintRules: Linter.RulesRecord = {
   "@typescript-eslint/adjacent-overload-signatures": "warn",
   "@typescript-eslint/array-type":
-  [ "warn", { default: "generic" } ],
+    [ "warn", { default: "generic" } ],
   "@typescript-eslint/ban-ts-comment": [
     "error",
     { "ts-expect-error": "allow-with-description" },
@@ -140,7 +146,7 @@ const typescriptEslintRules: Linter.RulesRecord = {
   "@typescript-eslint/init-declarations":              [ "error", "always" ],
   // Anything more than 3 and we should be using a params object
   "@typescript-eslint/max-params":
-  [ "error", { max: 3 } ],
+    [ "error", { max: 3 } ],
   "@typescript-eslint/member-ordering":        [ "warn" ],
   "@typescript-eslint/method-signature-style": [ "warn", "property" ],
   "@typescript-eslint/naming-convention":      [
@@ -169,27 +175,24 @@ const typescriptEslintRules: Linter.RulesRecord = {
   "@typescript-eslint/no-duplicate-enum-values":        "error",
   "@typescript-eslint/no-dynamic-delete":               "error",
   "@typescript-eslint/no-empty-function":               [ "error" ],
-  "@typescript-eslint/no-empty-interface":              [ "warn" ],
   "@typescript-eslint/no-empty-object-type":            [ "warn" ],
   "@typescript-eslint/no-explicit-any":
-  [ "error", { fixToUnknown: true } ],
+    [ "error", { fixToUnknown: true } ],
   "@typescript-eslint/no-extraneous-class":         [ "error" ],
   "@typescript-eslint/no-for-in-array":             "error",
   "@typescript-eslint/no-import-type-side-effects": "error",
   "@typescript-eslint/no-inferrable-types":         [ "warn" ],
   "@typescript-eslint/no-invalid-void-type":
-  [ "error" ],
-  "@typescript-eslint/no-loop-func":                            "error",
-  "@typescript-eslint/no-loss-of-precision":                    "error",
+    [ "error" ],
   "@typescript-eslint/no-misused-new":                          "error",
   "@typescript-eslint/no-namespace":                            "error",
   "@typescript-eslint/no-non-null-asserted-nullish-coalescing": "error",
   "@typescript-eslint/no-non-null-asserted-optional-chain":     "error",
   "@typescript-eslint/no-non-null-assertion":                   "error",
   "@typescript-eslint/no-require-imports":
-  [ "error" ],
+    [ "error" ],
   "@typescript-eslint/no-shadow":
-  [ "error" ],
+    [ "error" ],
   "@typescript-eslint/no-this-alias":                                [ "warn" ],
   "@typescript-eslint/no-unnecessary-parameter-property-assignment": "warn",
   "@typescript-eslint/no-unnecessary-type-constraint":               "warn",
@@ -207,7 +210,6 @@ const typescriptEslintRules: Linter.RulesRecord = {
   "@typescript-eslint/no-use-before-define":    [ "error" ],
   "@typescript-eslint/no-useless-constructor":  "warn",
   "@typescript-eslint/no-useless-empty-export": "warn",
-  "@typescript-eslint/no-var-requires":         [ "error" ],
   "@typescript-eslint/no-wrapper-object-types": "warn",
   "@typescript-eslint/parameter-properties":    [
     "warn",

@@ -1,6 +1,6 @@
 /**
- * @copyright nhcarrigan
- * @license Naomi's Public License
+ * @copyright SpellWare
+ * @license SpellWare License
  * @author Naomi Carrigan
  */
 
@@ -9,7 +9,7 @@ import { playwrightRules } from "../src/rules/playwright.ts";
 
 describe("playwright configs", () => {
   it("should never be an error", () => {
-    expect.assertions(42);
+    expect.assertions(49);
     const rules = Object.entries(playwrightRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)

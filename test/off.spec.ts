@@ -1,6 +1,6 @@
 /**
- * @copyright nhcarrigan
- * @license Naomi's Public License
+ * @copyright SpellWare
+ * @license SpellWare License
  * @author Naomi Carrigan
  */
 
@@ -17,7 +17,7 @@ import { vitestRules } from "../src/rules/vitest.js";
 
 describe("no rules should be turned off in", () => {
   it("eslint rules", () => {
-    expect.assertions(148);
+    expect.assertions(152);
     const rules = Object.entries(eslintRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)
@@ -37,7 +37,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("jsdoc rules", () => {
-    expect.assertions(43);
+    expect.assertions(48);
     const rules = Object.entries(jsdocRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)
@@ -47,7 +47,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("playwright rules", () => {
-    expect.assertions(42);
+    expect.assertions(49);
     const rules = Object.entries(playwrightRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)
@@ -67,7 +67,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("stylistic rules", () => {
-    expect.assertions(65);
+    expect.assertions(58);
     const rules = Object.entries(stylisticRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)
@@ -77,7 +77,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("typescript-eslint rules", () => {
-    expect.assertions(59);
+    expect.assertions(55);
     const rules = Object.entries(typescriptEslintRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)
@@ -87,7 +87,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("unicorn rules", () => {
-    expect.assertions(73);
+    expect.assertions(98);
     const rules = Object.entries(unicornRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)
@@ -97,7 +97,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("vitest rules", () => {
-    expect.assertions(45);
+    expect.assertions(49);
     const rules = Object.entries(vitestRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)

@@ -1,6 +1,6 @@
 /**
- * @copyright nhcarrigan
- * @license Naomi's Public License
+ * @copyright SpellWare
+ * @license SpellWare License
  * @author Naomi Carrigan
  */
 
@@ -25,8 +25,6 @@ const disabledEslintRules: Linter.RulesRecord = {
   "no-array-constructor":         "off",
   "no-empty-function":            "off",
   "no-implied-eval":              "off",
-  "no-loop-func":                 "off",
-  "no-loss-of-precision":         "off",
   "no-return-await":              "off",
   "no-shadow":                    "off",
   "no-throw-literal":             "off",
@@ -58,14 +56,14 @@ const eslintRules: Linter.RulesRecord = {
   "func-name-matching":    "error",
   "func-names":            [ "warn", "always" ],
   "func-style":
-  [ "warn", "declaration", { allowArrowFunctions: true } ],
+    [ "warn", "declaration", { allowArrowFunctions: true } ],
   "getter-return":                [ "error", { allowImplicit: false } ],
   "grouped-accessor-pairs":       "warn",
   "logical-assignment-operators": [ "error", "never" ],
   "max-classes-per-file":         [ "error", maxClasses ],
   "max-depth":                    [ "warn", maxDepth ],
   "max-lines":
-  [ "warn", { max: 300, skipBlankLines: true, skipComments: true } ],
+    [ "warn", { max: 300, skipBlankLines: true, skipComments: true } ],
   "max-lines-per-function": [
     "warn",
     { IIFEs: true, max: 50, skipBlankLines: true, skipComments: false },
@@ -125,6 +123,8 @@ const eslintRules: Linter.RulesRecord = {
   "no-labels":                       "warn",
   "no-lone-blocks":                  "warn",
   "no-lonely-if":                    "warn",
+  "no-loop-func":                    "error",
+  "no-loss-of-precision":            "error",
   "no-misleading-character-class":   "warn",
   "no-multi-assign":                 "warn",
   "no-multi-str":                    "warn",
@@ -153,6 +153,7 @@ const eslintRules: Linter.RulesRecord = {
   "no-sparse-arrays":                "error",
   "no-template-curly-in-string":     "warn",
   "no-this-before-super":            "error",
+  "no-unassigned-vars":              "error",
   "no-undef":                        "error",
   "no-undef-init":                   "warn",
   "no-underscore-dangle":            "warn",
@@ -188,6 +189,7 @@ const eslintRules: Linter.RulesRecord = {
   "prefer-rest-params":              "warn",
   "prefer-spread":                   "warn",
   "prefer-template":                 "warn",
+  "preserve-caught-error":           "warn",
   "radix":                           "error",
   "require-atomic-updates":          "error",
   "require-yield":                   "warn",

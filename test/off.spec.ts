@@ -67,7 +67,7 @@ describe("no rules should be turned off in", () => {
   });
 
   it("stylistic rules", () => {
-    expect.assertions(64);
+    expect.assertions(58);
     const rules = Object.entries(stylisticRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)

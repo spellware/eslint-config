@@ -17,11 +17,10 @@ export const reactRules: Linter.RulesRecord = {
   "react/forbid-prop-types":                     "warn",
   "react/forward-ref-uses-ref":                  "warn",
   "react/function-component-definition":
-    [ "warn",
-      {
-        namedComponents:   "arrow-function",
-        unnamedComponents: "arrow-function",
-      } ],
+    [ "warn", {
+      namedComponents:   "arrow-function",
+      unnamedComponents: "arrow-function",
+    } ],
   "react/hook-use-state":            "warn",
   "react/iframe-missing-sandbox":    "error",
   "react/jsx-boolean-value":         [ "warn", "always" ],

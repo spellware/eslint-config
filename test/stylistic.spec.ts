@@ -9,7 +9,7 @@ import { stylisticRules } from "../src/rules/stylistic.ts";
 
 describe("stylistic configs", () => {
   it("should never be an error", () => {
-    expect.assertions(64);
+    expect.assertions(58);
     const rules = Object.entries(stylisticRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)

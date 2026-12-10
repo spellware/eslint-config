@@ -10,7 +10,6 @@ import stylistic from "@stylistic/eslint-plugin";
 import tslint from "@typescript-eslint/eslint-plugin";
 import parser from "@typescript-eslint/parser";
 import vitest from "@vitest/eslint-plugin";
-import deprecation from "eslint-plugin-deprecation";
 import importPlugin from "eslint-plugin-import";
 import jsdoc from "eslint-plugin-jsdoc";
 import playwright from "eslint-plugin-playwright";
@@ -19,7 +18,6 @@ import sortKeysFix from "eslint-plugin-sort-keys-fix";
 import unicorn from "eslint-plugin-unicorn";
 import globals from "globals";
 import { commentsRules } from "./rules/comments.js";
-import { deprecationRules } from "./rules/deprecation.js";
 import { disabledEslintRules, eslintRules } from "./rules/eslint.js";
 import { importRules } from "./rules/import.js";
 import { jsdocRules } from "./rules/jsdoc.js";
@@ -54,8 +52,6 @@ const config: Array<Linter.Config> = [
       "@typescript-eslint": tslint,
       // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment -- Not unsafe, just not typed.
       "comments":           comments,
-      // @ts-expect-error They haven't typedef this yet because it technically doesn't support eslint9
-      "deprecation":        fixupPluginRules(deprecation),
       "import":             fixupPluginRules(importPlugin as ESLint.Plugin),
       "jsdoc":              jsdoc,
       "sort-keys-fix":      sortKeysFix as ESLint.Plugin,
@@ -70,7 +66,6 @@ const config: Array<Linter.Config> = [
       ...typescriptEslintRulesWithTypes,
       ...importRules,
       ...jsdocRules,
-      ...deprecationRules,
       ...stylisticRules,
       ...unicornRules,
       ...sortKeysFixRules,
@@ -184,8 +179,6 @@ const config: Array<Linter.Config> = [
       "@typescript-eslint": tslint,
       // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment -- Not unsafe, just not typed.
       "comments":           comments,
-      // @ts-expect-error They haven't typedef this yet because it technically doesn't support eslint9
-      "deprecation":        fixupPluginRules(deprecation),
       "import":             fixupPluginRules(importPlugin as ESLint.Plugin),
       "jsdoc":              jsdoc,
       "react":              react,
@@ -201,7 +194,6 @@ const config: Array<Linter.Config> = [
       ...typescriptEslintRulesWithTypes,
       ...importRules,
       ...jsdocRules,
-      ...deprecationRules,
       ...stylisticRules,
       ...unicornRules,
       ...sortKeysFixRules,

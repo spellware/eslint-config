@@ -9,7 +9,7 @@ import { disabledEslintRules, eslintRules } from "../src/rules/eslint.ts";
 
 describe("eslint configs", () => {
   it("should not enable disabled rules", () => {
-    expect.assertions(20);
+    expect.assertions(18);
     const disabled = Object.keys(disabledEslintRules);
     const enabled = Object.keys(eslintRules);
     for (const key of disabled) {
@@ -18,7 +18,7 @@ describe("eslint configs", () => {
   });
 
   it("all disabled rules should be off", () => {
-    expect.assertions(20);
+    expect.assertions(18);
     const rules = Object.entries(disabledEslintRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)

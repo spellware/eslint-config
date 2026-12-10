@@ -9,7 +9,7 @@ import { vitestRules } from "../src/rules/vitest.ts";
 
 describe("vitest configs", () => {
   it("should never be an error", () => {
-    expect.assertions(45);
+    expect.assertions(49);
     const rules = Object.entries(vitestRules);
     for (const [ name, rule ] of rules) {
       expect(Array.isArray(rule)

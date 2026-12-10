@@ -30,6 +30,7 @@ export const jsdocRules: Linter.RulesRecord = {
     },
   ],
   "jsdoc/empty-tags":              "warn",
+  "jsdoc/escape-inline-tags":      "warn",
   "jsdoc/implements-on-classes":   "warn",
   "jsdoc/imports-as-dependencies": "warn",
   "jsdoc/informative-docs":        "warn",
@@ -86,6 +87,7 @@ export const jsdocRules: Linter.RulesRecord = {
       },
     },
   ],
+  "jsdoc/require-next-description":     "warn",
   "jsdoc/require-param":                "warn",
   "jsdoc/require-param-description":    "warn",
   "jsdoc/require-param-name":           "warn",
@@ -96,9 +98,12 @@ export const jsdocRules: Linter.RulesRecord = {
   "jsdoc/require-returns-check":        "warn",
   "jsdoc/require-returns-description":  "warn",
   "jsdoc/require-template":             "warn",
+  "jsdoc/require-template-description": "warn",
   "jsdoc/require-throws":               "warn",
+  "jsdoc/require-throws-description":   "warn",
   "jsdoc/require-yields":               "warn",
   "jsdoc/require-yields-check":         "warn",
+  "jsdoc/require-yields-description":   "warn",
   "jsdoc/sort-tags":                    [
     "warn",
     {

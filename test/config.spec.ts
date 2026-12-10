@@ -31,6 +31,7 @@ expect.extend({
     for (const [ key, value ] of Object.entries(expected)) {
       if (!(key in received)) {
         missingRules.push(key);
+      // eslint-disable-next-line unicorn/no-this-outside-of-class -- Vitest binds the matcher context to this.
       } else if (!this.equals(received[key], value)) {
         mismatchedRules.push(key);
       }

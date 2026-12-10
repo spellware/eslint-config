@@ -111,4 +111,4 @@ Copyright held by SpellWare.
 
 ## Contact
 
-We may be contacted through our [Chat Server](http://chat.spellware.dev) or via email at `contact@nhcarrigan.com`.
+We may be contacted through our [Chat Server](http://chat.spellware.dev) or via email at `contact@spellware.dev`.

@@ -54,9 +54,8 @@ const config: Array<Linter.Config> = [
       "comments":           comments,
       "import":             fixupPluginRules(importPlugin as ESLint.Plugin),
       "jsdoc":              jsdoc,
-      "sort-keys-fix":      sortKeysFix as ESLint.Plugin,
-      // @ts-expect-error They haven't typedef this yet because it technically doesn't support eslint9
-      "stylistic":          fixupPluginRules(stylistic),
+      "sort-keys-fix":      fixupPluginRules(sortKeysFix as ESLint.Plugin),
+      "stylistic":          stylistic,
       "unicorn":            unicorn,
     },
     rules: {
@@ -94,9 +93,8 @@ const config: Array<Linter.Config> = [
       "comments":           comments,
       "import":             fixupPluginRules(importPlugin as ESLint.Plugin),
       "jsdoc":              jsdoc,
-      "sort-keys-fix":      sortKeysFix as ESLint.Plugin,
-      // @ts-expect-error They haven't typedef this yet because it technically doesn't support eslint9
-      "stylistic":          fixupPluginRules(stylistic),
+      "sort-keys-fix":      fixupPluginRules(sortKeysFix as ESLint.Plugin),
+      "stylistic":          stylistic,
       "unicorn":            unicorn,
       "vitest":             vitest,
     },
@@ -136,9 +134,8 @@ const config: Array<Linter.Config> = [
       "import":             fixupPluginRules(importPlugin as ESLint.Plugin),
       "jsdoc":              jsdoc,
       "playwright":         playwright,
-      "sort-keys-fix":      sortKeysFix as ESLint.Plugin,
-      // @ts-expect-error They haven't typedef this yet because it technically doesn't support eslint9
-      "stylistic":          fixupPluginRules(stylistic),
+      "sort-keys-fix":      fixupPluginRules(sortKeysFix as ESLint.Plugin),
+      "stylistic":          stylistic,
       "unicorn":            unicorn,
     },
     rules: {
@@ -181,10 +178,9 @@ const config: Array<Linter.Config> = [
       "comments":           comments,
       "import":             fixupPluginRules(importPlugin as ESLint.Plugin),
       "jsdoc":              jsdoc,
-      "react":              react,
-      "sort-keys-fix":      sortKeysFix as ESLint.Plugin,
-      // @ts-expect-error They haven't typedef this yet because it technically doesn't support eslint9
-      "stylistic":          fixupPluginRules(stylistic),
+      "react":              fixupPluginRules(react),
+      "sort-keys-fix":      fixupPluginRules(sortKeysFix as ESLint.Plugin),
+      "stylistic":          stylistic,
       "unicorn":            unicorn,
     },
     rules: {

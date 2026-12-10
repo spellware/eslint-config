@@ -14,7 +14,7 @@ export const stylisticRules: Linter.RulesRecord = {
   "stylistic/array-element-newline": [ "warn", "consistent" ],
   "stylistic/arrow-parens":          [ "warn", "always" ],
   "stylistic/arrow-spacing":
-  [ "warn", { after: true, before: true } ],
+    [ "warn", { after: true, before: true } ],
   "stylistic/block-spacing":                  [ "warn", "always" ],
   "stylistic/brace-style":                    [ "warn", "1tbs" ],
   "stylistic/comma-dangle":                   [ "warn", "always-multiline" ],
@@ -36,7 +36,7 @@ export const stylisticRules: Linter.RulesRecord = {
       mode:        "strict" },
   ],
   "stylistic/keyword-spacing":
-  [ "warn", { after: true, before: true } ],
+    [ "warn", { after: true, before: true } ],
   "stylistic/line-comment-position": [ "warn", "above" ],
   "stylistic/linebreak-style":       [ "warn", "unix" ],
   "stylistic/lines-around-comment":  [
@@ -56,7 +56,7 @@ export const stylisticRules: Linter.RulesRecord = {
   "stylistic/multiline-ternary":       [ "warn", "always" ],
   "stylistic/new-parens":              [ "warn", "always" ],
   "stylistic/newline-per-chained-call":
-  [ "warn", { ignoreChainWithDepth: 2 } ],
+    [ "warn", { ignoreChainWithDepth: 2 } ],
   "stylistic/no-confusing-arrow": [
     "warn",
     { allowParens: false, onlyOneSimpleParam: false },
@@ -68,24 +68,24 @@ export const stylisticRules: Linter.RulesRecord = {
   [ "warn", { allowSamePrecedence: false } ],
   "stylistic/no-mixed-spaces-and-tabs": [ "warn" ],
   "stylistic/no-multi-spaces":
-  [ "warn", { exceptions: { Property: true, TSTypeAnnotation: true } } ],
+    [ "warn", { exceptions: { Property: true, TSTypeAnnotation: true } } ],
   "stylistic/no-multiple-empty-lines":       [ "warn", { max: 1 } ],
   "stylistic/no-tabs":                       "warn",
   "stylistic/no-trailing-spaces":            "warn",
   "stylistic/no-whitespace-before-property": "warn",
   "stylistic/object-curly-newline":
-  [ "warn", { consistent: true } ],
+    [ "warn", { consistent: true } ],
   "stylistic/object-curly-spacing":         [ "warn", "always" ],
   "stylistic/one-var-declaration-per-line": [ "warn", "always" ],
   "stylistic/operator-linebreak":           [ "warn", "before" ],
   "stylistic/padded-blocks":                [ "warn", "never" ],
   "stylistic/quote-props":                  [ "warn", "consistent-as-needed" ],
   "stylistic/quotes":
-  [ "warn", "double", { allowTemplateLiterals: true } ],
+    [ "warn", "double", { allowTemplateLiterals: "always" } ],
   "stylistic/rest-spread-spacing": [ "warn", "never" ],
   "stylistic/semi":                [ "warn", "always" ],
   "stylistic/semi-spacing":
-  [ "warn", { after: true, before: false } ],
+    [ "warn", { after: true, before: false } ],
   "stylistic/semi-style":                  [ "warn", "last" ],
   "stylistic/space-before-blocks":         [ "warn", "always" ],
   "stylistic/space-before-function-paren": [ "warn", "never" ],
@@ -93,11 +93,11 @@ export const stylisticRules: Linter.RulesRecord = {
   "stylistic/space-infix-ops":             [ "warn" ],
   "stylistic/spaced-comment":              [ "warn", "always" ],
   "stylistic/switch-colon-spacing":
-  [ "warn", { after: true, before: false } ],
+    [ "warn", { after: true, before: false } ],
   "stylistic/template-curly-spacing": [ "warn", "never" ],
   "stylistic/template-tag-spacing":   [ "warn", "never" ],
   "stylistic/type-annotation-spacing":
-  [ "warn", { after: true, before: false } ],
+    [ "warn", { after: true, before: false } ],
   "stylistic/type-generic-spacing":     "warn",
   "stylistic/type-named-tuple-spacing": "warn",
   "stylistic/wrap-iife":                [ "warn", "inside" ],

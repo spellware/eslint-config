@@ -58,14 +58,14 @@ const eslintRules: Linter.RulesRecord = {
   "func-name-matching":    "error",
   "func-names":            [ "warn", "always" ],
   "func-style":
-  [ "warn", "declaration", { allowArrowFunctions: true } ],
+    [ "warn", "declaration", { allowArrowFunctions: true } ],
   "getter-return":                [ "error", { allowImplicit: false } ],
   "grouped-accessor-pairs":       "warn",
   "logical-assignment-operators": [ "error", "never" ],
   "max-classes-per-file":         [ "error", maxClasses ],
   "max-depth":                    [ "warn", maxDepth ],
   "max-lines":
-  [ "warn", { max: 300, skipBlankLines: true, skipComments: true } ],
+    [ "warn", { max: 300, skipBlankLines: true, skipComments: true } ],
   "max-lines-per-function": [
     "warn",
     { IIFEs: true, max: 50, skipBlankLines: true, skipComments: false },

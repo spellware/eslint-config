@@ -19,3 +19,12 @@ blockExoticSubdeps: true
 
 # Allow the lockfile to be updated during install (set to true in CI for stricter reproducibility)
 preferFrozenLockfile: false
+
+# Peer dependencies
+
+# eslint-plugin-deprecation is unmaintained and has not declared support for ESLint 9 or TypeScript 6
+peerDependencyRules:
+  allowedVersions:
+    eslint-plugin-deprecation>eslint: "9"
+    eslint-plugin-deprecation>typescript: "6"
+    "@typescript-eslint/utils@7>eslint": "9"

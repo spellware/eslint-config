@@ -9,14 +9,14 @@ import type { Linter } from "eslint";
 export const unicornRules: Linter.RulesRecord = {
   "unicorn/better-regex": "warn",
   "unicorn/catch-error-name":
-  [ "warn", { name: "error" } ],
+    [ "warn", { name: "error" } ],
   "unicorn/consistent-destructuring":      "warn",
   "unicorn/consistent-empty-array-spread": "error",
   "unicorn/consistent-function-scoping":   "error",
   "unicorn/error-message":                 "error",
   "unicorn/escape-case":                   "warn",
   "unicorn/filename-case":
-  [ "warn", { case: "camelCase" } ],
+    [ "warn", { case: "camelCase" } ],
   "unicorn/no-array-callback-reference":             "error",
   "unicorn/no-array-for-each":                       "warn",
   "unicorn/no-array-method-this-argument":           "error",

@@ -60,9 +60,9 @@ importers:
         specifier: '>=18'
         version: 18.3.1
     devDependencies:
-      '@nhcarrigan/typescript-config':
-        specifier: 6.0.0
-        version: 6.0.0(@typescript/typescript6@6.0.2)
+      '@spellware/typescript-config':
+        specifier: npm:@nhcarrigan/typescript-config@6.0.0
+        version: '@nhcarrigan/typescript-config@6.0.0(@typescript/typescript6@6.0.2)'
       '@types/eslint':
         specifier: 9.6.1
         version: 9.6.1

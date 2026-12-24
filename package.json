@@ -1,5 +1,5 @@
 {
-  "name": "@nhcarrigan/eslint-config",
+  "name": "@spellware/eslint-config",
   "version": "0.0.0",
   "description": "Global config for ESLint",
   "main": "prod/index.js",
@@ -54,7 +54,7 @@
     "vitest": ">=2"
   },
   "devDependencies": {
-    "@nhcarrigan/typescript-config": "6.0.0",
+    "@spellware/typescript-config": "npm:@nhcarrigan/typescript-config@6.0.0",
     "@types/eslint": "9.6.1",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.0.2",

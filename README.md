@@ -1,32 +1,32 @@
-# Naomi's ESLint Config
+# SpellWare ESLint Config
 
-This package holds my ESLint configuration for easy installation and syncing changes across projects.
+This package holds SpellWare's ESLint configuration for easy installation and syncing changes across projects.
 
 ## Live Version
 
-This package is currently published. [View the `npm` page](https://www.npmjs.com/package/@nhcarrigan/eslint-config).
+This package is currently published. [View the `npm` page](https://www.npmjs.com/package/@spellware/eslint-config).
 
 ## Installation
 
 To install this package, run the following command:
 
 ```bash
-npm i @nhcarrigan/eslint-config eslint
+npm i @spellware/eslint-config eslint
 ```
 
 ## Compatibility
 
-This package is compatible with ESLint 9.38 or later (ESLint 10 is not supported yet) and TypeScript 6.0.
+This package is compatible with ESLint 10.4 or later and TypeScript 6.0.
 
 ## Usage
 
 To use this package, add the following to your `eslint.config.js` file:
 
 ```js
-import NaomisConfig from "@nhcarrigan/eslint-config";
+import SpellWareConfig from "@spellware/eslint-config";
 
 export default [
-  ...NaomisConfig,
+  ...SpellWareConfig,
   // Any overrides you need, such as:
    {
    rules: {
@@ -91,13 +91,17 @@ The only exception is the `disabledEslintRules` object, which explicitly turns o
 
 All style changes should be proposed in our [chat server](https://chat.spellware.dev).
 
+## Migrating from `@nhcarrigan/eslint-config`
+
+This package was previously published as `@nhcarrigan/eslint-config`. To migrate, replace that package with `@spellware/eslint-config` in your `package.json` and in your `eslint.config.js` import. The rule configuration carries over from `@nhcarrigan/eslint-config` 7.0.0.
+
 ## Feedback and Bugs
 
-If you have feedback or a bug report, please [log a ticket on our forum](https://support.spellware.dev).
+If you have feedback or a bug report, please [open an issue](https://github.com/spellware/eslint-config/issues). To report a security vulnerability, follow our [security policy](SECURITY.md) instead.
 
 ## Contributing
 
-If you would like to contribute to the project, you may create a Pull Request containing your proposed changes and we will review it as soon as we are able! Please review our [contributing guidelines](CONTRIBUTING.md) first.
+If you would like to contribute to the project, you may open a pull request containing your proposed changes and we will review it as soon as we are able! Please review our [contributing guidelines](CONTRIBUTING.md) first. Every commit must be signed, and contributions are assigned to SpellWare under the licence.
 
 ## Code of Conduct
 
@@ -105,10 +109,10 @@ Before interacting with our community, please read our [Code of Conduct](CODE_OF
 
 ## License
 
-This software is licensed under our [global software license](https://docs.spellware.dev/legal/license/).
+This software is licensed under the [SpellWare Licence](https://docs.spellware.dev/legal/license/). It is proprietary and source-visible, not open source. You may install and use the unmodified package in any project, including a commercial one. You may not modify it except to prepare a contribution, or re-host it.
 
 Copyright held by SpellWare.
 
 ## Contact
 
-We may be contacted through our [Chat Server](http://chat.spellware.dev) or via email at `contact@spellware.dev`.
+We may be contacted through our [Chat Server](https://chat.spellware.dev) or via email at `contact@spellware.dev`.

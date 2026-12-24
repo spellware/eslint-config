@@ -1,7 +1,7 @@
 {
   "name": "@spellware/eslint-config",
   "version": "0.0.0",
-  "description": "Global config for ESLint",
+  "description": "SpellWare's shared ESLint configuration.",
   "main": "prod/index.js",
   "type": "module",
   "scripts": {
@@ -21,14 +21,15 @@
     "pnpm": ">=9"
   },
   "keywords": [
-    "eslint"
+    "eslint",
+    "eslint-config"
   ],
   "author": "Naomi Carrigan",
   "license": "SEE LICENSE IN https://docs.spellware.dev/legal/license/",
   "bugs": {
     "url": "https://github.com/spellware/eslint-config/issues"
   },
-  "homepage": "https://github.com/spellware/eslint-config",
+  "homepage": "https://docs.spellware.dev/projects/eslint-config/",
   "dependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
     "@eslint/compat": "2.1.1",

@@ -1,4 +1,4 @@
-/.forgejo/
+/.github/
 .prettierrc.json
 .gitattributes
 /src/

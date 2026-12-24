@@ -1,7 +1,7 @@
-import naomisRules from "./prod/index.js";
+import spellWareRules from "./prod/index.js";
 
 export default [
-  ...naomisRules,
+  ...spellWareRules,
   {
     rules: {
       "@typescript-eslint/naming-convention": "off",

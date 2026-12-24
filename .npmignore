@@ -1,0 +1,7 @@
+/.forgejo/
+.prettierrc.json
+.gitattributes
+/src/
+
+# Ignore packed files so that npm pack can be run locally
+*.tgz

@@ -1,7 +1,8 @@
 # Security
 
-# Do not execute any scripts of installed packages (project scripts still run)
-ignoreDepScripts: true
+# Dependency scripts only run if listed in allowBuilds (project scripts still run)
+# Fail the install if any dependency has a build script that has not been reviewed
+strictDepBuilds: true
 # Do not automatically run pre/post scripts (e.g. preinstall, postbuild)
 enablePrePostScripts: false
 # Only allow packages published at least 10 days ago (reduces risk of compromised packages)
